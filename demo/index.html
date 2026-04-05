@@ -1,0 +1,994 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>绿瓷防盾 | 双固废高值化工业防腐解决方案</title>
+    <meta
+      name="description"
+      content="绿瓷防盾聚焦尾矿细泥与废玻璃双固废资源化，提供低温烧结高性能工业防腐陶瓷材料与固废资源互联网平台。"
+    />
+
+    <link rel="shortcut icon" href="assets/images/green/logo.png" type="image/png" />
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="assets/css/animate.css" />
+    <link rel="stylesheet" href="assets/css/lineicons.css" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="assets/css/ud-styles.css" />
+
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Ma+Shan+Zheng&family=ZCOOL+XiaoWei&display=swap");
+
+      :root {
+        --font: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+        --primary-color: #0f766e;
+        --heading-color: #0f172a;
+        --body-color: #475569;
+      }
+
+      .display-cn {
+        font-family: "ZCOOL XiaoWei", "STKaiti", "KaiTi", serif;
+        letter-spacing: 1px;
+      }
+
+      .ud-section-title h2.display-cn {
+        font-size: 46px;
+        line-height: 1.25;
+      }
+
+      .startup-logo {
+        font-size: 20px;
+        letter-spacing: 0.5px;
+      }
+
+      .ud-header .navbar-brand img {
+        max-height: 42px;
+      }
+
+      .hero-panel {
+        background: rgba(255, 255, 255, 0.12);
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        border-radius: 18px;
+        padding: 18px;
+        backdrop-filter: blur(2px);
+      }
+
+      .hero-panel img {
+        width: 100%;
+        border-radius: 12px;
+      }
+
+      .hero-tags {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 10px;
+        margin: 12px 0 8px;
+      }
+
+      .tag-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 13px;
+        margin: 0;
+        font-size: 13px;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.3);
+        background: rgba(255, 255, 255, 0.16);
+        color: #fff;
+      }
+
+      .hero-stat-grid {
+        margin-top: 36px;
+        background: #ffffff;
+        border-radius: 14px;
+        box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12);
+        overflow: hidden;
+      }
+
+      .hero-stat {
+        padding: 20px 14px;
+        text-align: center;
+        border-right: 1px solid #e2e8f0;
+      }
+
+      .hero-stat:last-child {
+        border-right: none;
+      }
+
+      .hero-stat .k {
+        display: block;
+        color: var(--primary-color);
+        font-size: 26px;
+        font-weight: 700;
+        line-height: 1.15;
+      }
+
+      .hero-stat .v {
+        display: block;
+        color: #64748b;
+        font-size: 13px;
+        margin-top: 6px;
+      }
+
+      .scene-card {
+        background: #fff;
+        border: 1px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 22px;
+        height: 100%;
+        box-shadow: 0 8px 20px rgba(15, 23, 42, 0.04);
+      }
+
+      .scene-card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+        border-radius: 10px;
+        margin-bottom: 14px;
+      }
+
+      .scene-card h4 {
+        font-size: 20px;
+        margin-bottom: 10px;
+      }
+
+      .scene-meta {
+        font-size: 14px;
+        color: #0f766e;
+        font-weight: 600;
+        margin-bottom: 8px;
+      }
+
+      .section-note {
+        max-width: 840px;
+        margin: 0 auto;
+        text-align: center;
+        color: #64748b;
+      }
+
+      .platform-grid-card {
+        background: #fff;
+        border: 1px solid #dbe6ee;
+        border-radius: 14px;
+        overflow: hidden;
+        height: 100%;
+        box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+        transition: transform 0.25s ease, box-shadow 0.25s ease;
+      }
+
+      .platform-grid-card:hover {
+        transform: translateY(-6px);
+        box-shadow: 0 20px 36px rgba(15, 23, 42, 0.12);
+      }
+
+      .platform-card-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        padding: 16px 18px;
+        background: linear-gradient(120deg, #0f766e 0%, #0f5f77 100%);
+      }
+
+      .platform-card-top h4 {
+        color: #fff;
+        font-size: 19px;
+        margin: 0;
+      }
+
+      .platform-icon {
+        width: 42px;
+        height: 42px;
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255, 255, 255, 0.2);
+        color: #fff;
+        font-size: 18px;
+        flex-shrink: 0;
+      }
+
+      .platform-card-body {
+        padding: 18px;
+      }
+
+      .platform-card-body p {
+        margin-bottom: 12px;
+        color: #475569;
+      }
+
+      .platform-points {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .platform-points li {
+        position: relative;
+        padding-left: 18px;
+        margin-bottom: 9px;
+        color: #334155;
+        font-size: 14px;
+      }
+
+      .platform-points li::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 9px;
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #14b8a6;
+      }
+
+      .business-shell {
+        background: #fff;
+        border: 1px solid #dce7ef;
+        border-radius: 16px;
+        padding: 22px;
+        height: 100%;
+        box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+      }
+
+      .business-shell.primary {
+        background: linear-gradient(135deg, #0f172a 0%, #1f4b5f 100%);
+        border-color: rgba(255, 255, 255, 0.08);
+      }
+
+      .business-shell.primary h3,
+      .business-shell.primary p,
+      .business-shell.primary li,
+      .business-shell.primary .shell-tag {
+        color: #e2e8f0;
+      }
+
+      .shell-top {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 14px;
+      }
+
+      .shell-tag {
+        display: inline-block;
+        padding: 6px 11px;
+        border-radius: 999px;
+        background: #ecfeff;
+        color: #0f172a;
+        font-size: 12px;
+        border: 1px solid #bae6fd;
+      }
+
+      .shell-top h3 {
+        margin: 10px 0 0;
+        font-size: 28px;
+      }
+
+      .business-bullets {
+        list-style: none;
+        margin: 12px 0 0;
+        padding: 0;
+      }
+
+      .business-bullets li {
+        position: relative;
+        padding-left: 27px;
+        margin-bottom: 12px;
+      }
+
+      .business-bullets li i {
+        position: absolute;
+        left: 0;
+        top: 3px;
+        color: #14b8a6;
+      }
+
+      .biz-chip-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 14px;
+      }
+
+      .biz-chip {
+        display: inline-flex;
+        align-items: center;
+        border-radius: 999px;
+        border: 1px solid rgba(255, 255, 255, 0.28);
+        color: #fff;
+        padding: 6px 10px;
+        font-size: 12px;
+      }
+
+      .metric-board {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 8px;
+      }
+
+      .metric-box {
+        border: 1px solid #dbe6ee;
+        border-radius: 12px;
+        padding: 12px;
+        background: linear-gradient(160deg, #ffffff 0%, #f3f9f8 100%);
+      }
+
+      .metric-key {
+        display: block;
+        font-size: 13px;
+        color: #64748b;
+        margin-bottom: 6px;
+      }
+
+      .metric-num {
+        display: block;
+        font-size: 28px;
+        line-height: 1.1;
+        font-weight: 700;
+        color: #0f172a;
+      }
+
+      .metric-footnote {
+        margin-top: 12px;
+        color: #475569;
+        font-size: 14px;
+      }
+
+      #roadmap {
+        background: linear-gradient(180deg, #f8fbff 0%, #eef8f5 100%);
+      }
+
+      .roadmap-stage {
+        position: relative;
+        background: #fff;
+        border: 1px solid #dce7ef;
+        border-radius: 16px;
+        padding: 22px;
+        height: 100%;
+        overflow: hidden;
+        box-shadow: 0 12px 26px rgba(15, 23, 42, 0.06);
+      }
+
+      .roadmap-stage::before {
+        content: attr(data-step);
+        position: absolute;
+        right: 12px;
+        top: -8px;
+        font-size: 72px;
+        font-weight: 800;
+        color: rgba(15, 118, 110, 0.08);
+        line-height: 1;
+      }
+
+      .stage-kicker {
+        display: inline-block;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: #dcfce7;
+        border: 1px solid #bbf7d0;
+        color: #166534;
+        font-size: 12px;
+        margin-bottom: 8px;
+      }
+
+      .roadmap-stage h4 {
+        font-size: 27px;
+        margin-bottom: 10px;
+      }
+
+      .roadmap-stage p {
+        color: #475569;
+      }
+
+      .stage-meta {
+        margin-top: 10px;
+      }
+
+      .stage-meta span {
+        display: inline-block;
+        margin-right: 8px;
+        margin-bottom: 8px;
+        padding: 6px 10px;
+        border-radius: 999px;
+        background: #ecfeff;
+        border: 1px solid #bae6fd;
+        font-size: 12px;
+      }
+
+      .partner-panel {
+        margin-top: 20px;
+        background: #fff;
+        border: 1px solid #dce7ef;
+        border-radius: 16px;
+        padding: 20px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.05);
+      }
+
+      .partner-panel h4 {
+        font-size: 28px;
+        margin-bottom: 14px;
+      }
+
+      .partner-cloud {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .partner-pill {
+        border: 1px solid #cbd5e1;
+        border-radius: 999px;
+        padding: 8px 12px;
+        font-size: 13px;
+        color: #334155;
+        background: #fff;
+      }
+
+      @media (max-width: 991px) {
+        .hero-stat {
+          border-right: none;
+          border-bottom: 1px solid #e2e8f0;
+        }
+
+        .hero-stat:last-child {
+          border-bottom: none;
+        }
+
+        .ud-section-title h2.display-cn {
+          font-size: 36px;
+        }
+
+        .shell-top h3,
+        .roadmap-stage h4,
+        .partner-panel h4 {
+          font-size: 24px;
+        }
+      }
+
+      @media (max-width: 575px) {
+        .metric-board {
+          grid-template-columns: 1fr;
+        }
+
+        .hero-tags {
+          justify-content: center;
+        }
+
+        .ud-hero-content {
+          text-align: center;
+        }
+      }
+    
+
+      /* Reused from StartBootstrap Landing Page (MIT) */
+      .features-icons {
+        padding-top: 7rem;
+        padding-bottom: 7rem;
+      }
+
+      .features-icons .features-icons-item {
+        max-width: 20rem;
+      }
+
+      .features-icons .features-icons-item .features-icons-icon {
+        height: 7rem;
+      }
+
+      .features-icons .features-icons-item .features-icons-icon i {
+        font-size: 4.5rem;
+      }
+
+      .showcase .showcase-text {
+        padding: 3rem;
+      }
+
+      .showcase .showcase-img {
+        min-height: 30rem;
+        background-size: cover;
+        background-position: center;
+      }
+
+      @media (min-width: 768px) {
+        .showcase .showcase-text {
+          padding: 7rem;
+        }
+      }
+
+      .testimonials {
+        padding-top: 7rem;
+        padding-bottom: 7rem;
+      }
+
+      .testimonials .testimonial-item {
+        max-width: 18rem;
+      }
+
+      .testimonials .testimonial-item img {
+        max-width: 12rem;
+        box-shadow: 0px 5px 5px 0px #adb5bd;
+      }
+
+    </style>
+  </head>
+  <body>
+    <header class="ud-header">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <nav class="navbar navbar-expand-lg">
+              <a class="navbar-brand" href="#home">
+                <img src="assets/images/green/logo.png" alt="绿瓷防盾" />
+              </a>
+              <button class="navbar-toggler">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+              </button>
+
+              <div class="navbar-collapse">
+                <ul id="nav" class="navbar-nav mx-auto">
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#home">首页</a></li>
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#pain">痛点与方案</a></li>
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#products">产品矩阵</a></li>
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#platform">互联网平台</a></li>
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#business">商业模式</a></li>
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#roadmap">发展路线</a></li>
+                  <li class="nav-item"><a class="ud-menu-scroll" href="#contact">联系我们</a></li>
+                </ul>
+              </div>
+
+              <div class="navbar-btn d-none d-sm-inline-block">
+                <a class="ud-main-btn ud-white-btn" href="#contact">获取项目资料</a>
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <section class="ud-hero" id="home">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-lg-7">
+            <div class="ud-hero-content wow fadeInUp" data-wow-delay=".15s">
+              <h1 class="ud-hero-title">双固废高值化，打造工业防腐新材料底座</h1>
+              <p class="ud-hero-desc">
+                绿瓷防盾以“尾矿细泥 + 废玻璃”双固废为核心原料，结合低温烧结工艺，面向电力、冶金、化工、海洋、市政等高腐蚀场景，提供高性能、低能耗、可追溯的工业防护解决方案。
+              </p>
+              <div class="hero-tags">
+                <span class="tag-chip"><i class="lni lni-shield"></i> 高性能防腐</span>
+                <span class="tag-chip"><i class="lni lni-recycle"></i> 固废资源化</span>
+                <span class="tag-chip"><i class="lni lni-leaf"></i> 低碳合规</span>
+              </div>
+              <ul class="ud-hero-buttons">
+                <li><a href="#products" class="ud-main-btn ud-white-btn">查看产品矩阵</a></li>
+                <li><a href="#platform" class="ud-main-btn ud-link-btn">查看平台闭环</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-5">
+            <div class="hero-panel wow fadeInUp" data-wow-delay=".25s">
+              <img src="assets/images/green/process.jpg" alt="工艺流程与应用场景" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stat-grid wow fadeInUp" data-wow-delay=".3s">
+          <div class="row g-0">
+            <div class="col-lg hero-stat">
+              <span class="k">40%</span>
+              <span class="v">原料成本优化</span>
+            </div>
+            <div class="col-lg hero-stat">
+              <span class="k">200 吨</span>
+              <span class="v">中试/短期产能</span>
+            </div>
+            <div class="col-lg hero-stat">
+              <span class="k">1000 吨</span>
+              <span class="v">扩产/中期产能</span>
+            </div>
+            <div class="col-lg hero-stat">
+              <span class="k">2.35 年</span>
+              <span class="v">静态投资回收期</span>
+            </div>
+            <div class="col-lg hero-stat">
+              <span class="k">2.5 年</span>
+              <span class="v">动态投资回收期</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="pain" class="ud-features">
+      <div class="container">
+        <div class="row">
+          <div class="col-lg-12">
+            <div class="ud-section-title">
+              <span>痛点与方案</span>
+              <h2>围绕工业防腐与固废处置的核心矛盾，给出可落地路径</h2>
+              <p class="section-note">
+                传统防腐材料寿命短、运维成本高；传统陶瓷高温烧结能耗高；尾矿与废玻璃长期堆存带来环保压力。项目通过双固废配方与低温烧结协同，形成性能、成本、环保三重平衡。
+              </p>
+            </div>
+          </div>
+        </div>
+        <div class="row">
+          <div class="col-lg-4 col-md-6">
+            <div class="ud-single-feature wow fadeInUp" data-wow-delay=".1s">
+              <div class="ud-feature-icon"><i class="lni lni-stats-up"></i></div>
+              <div class="ud-feature-content">
+                <h3 class="ud-feature-title">防腐性能提升</h3>
+                <p class="ud-feature-desc">
+                  常温抗压强度最高可达 66.53MPa，高温腐蚀速率 ≤0.02mm/a，面向高磨损、高腐蚀工况提供更长服役周期。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="ud-single-feature wow fadeInUp" data-wow-delay=".15s">
+              <div class="ud-feature-icon"><i class="lni lni-coin"></i></div>
+              <div class="ud-feature-content">
+                <h3 class="ud-feature-title">综合成本优化</h3>
+                <p class="ud-feature-desc">
+                  双固废替代部分传统原料，形成原料端降本，配合寿命延长与维护频次下降，实现全生命周期成本控制。
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="ud-single-feature wow fadeInUp" data-wow-delay=".2s">
+              <div class="ud-feature-icon"><i class="lni lni-leaf"></i></div>
+              <div class="ud-feature-content">
+                <h3 class="ud-feature-title">低碳与合规协同</h3>
+                <p class="ud-feature-desc">
+                  固废资源化利用与工艺降耗并行，支持项目在“无废城市”、环保监管、产业升级场景中的合规与政策匹配。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="ud-about">
+      <div class="container">
+        <div class="ud-section-title">
+          <span>产品矩阵</span>
+          <h2>覆盖五大工业防护场景的产品体系</h2>
+          <p class="section-note">围绕高温、高腐蚀、高磨损工况进行产品分型，形成标准化产品 + 场景化适配能力。</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6">
+            <div class="scene-card wow fadeInUp" data-wow-delay=".05s">
+              <img src="assets/images/green/chuanganqi.png" alt="工业锅炉水冷壁防腐陶瓷衬板" />
+              <h4>工业锅炉水冷壁防腐陶瓷衬板</h4>
+              <div class="scene-meta">电站与工业锅炉场景</div>
+              <p>适配高温冲刷与腐蚀部位，提升设备运行稳定性，降低停机检修频率。</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="scene-card wow fadeInUp" data-wow-delay=".1s">
+              <img src="assets/images/green/jiance.png" alt="化工设备防腐陶瓷管道" />
+              <h4>化工设备防腐陶瓷管道</h4>
+              <div class="scene-meta">化工介质输送场景</div>
+              <p>面向酸碱盐等复杂介质，兼顾耐腐蚀与耐磨性能，降低化工系统维护成本。</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="scene-card wow fadeInUp" data-wow-delay=".15s">
+              <img src="assets/images/green/yunweiyi.png" alt="冶金行业防腐耐磨陶瓷砖" />
+              <h4>冶金行业防腐耐磨陶瓷砖</h4>
+              <div class="scene-meta">冶金与高磨损场景</div>
+              <p>针对冶炼与输送系统的高磨损工况，延长关键部位使用寿命，提升运行连续性。</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="scene-card wow fadeInUp" data-wow-delay=".2s">
+              <img src="assets/images/green/zhenlie.png" alt="海洋工程防腐陶瓷防护板" />
+              <h4>海洋工程防腐陶瓷防护板</h4>
+              <div class="scene-meta">高盐雾海洋环境</div>
+              <p>适配高盐雾、高湿度工况，强化海洋平台与沿海工程结构防护能力。</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="scene-card wow fadeInUp" data-wow-delay=".25s">
+              <img src="assets/images/green/safe.png" alt="固废基防腐陶瓷复合管件" />
+              <h4>固废基防腐陶瓷复合管件</h4>
+              <div class="scene-meta">市政与工业管网场景</div>
+              <p>为污水与工业排放系统提供低成本、长寿命的防护型管件解决方案。</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6">
+            <div class="scene-card wow fadeInUp" data-wow-delay=".3s">
+              <img src="assets/images/green/shiyou.png" alt="辅助产品与工程服务" />
+              <h4>辅助产品与工程服务</h4>
+              <div class="scene-meta">售前-售中-售后全周期</div>
+              <p>提供配套粘结剂、安装支持、巡检维护与工况优化建议，提升客户落地效率。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="platform" class="features-icons bg-light text-center">
+      <div class="container">
+        <div class="ud-section-title text-center mx-auto mb-5">
+          <span>固废资源互联网平台</span>
+          <h2>打通收、储、运、用全流程的数据闭环</h2>
+          <p>
+            平台定位为“固废供需数字化撮合 + 绿色低碳溯源”，连接上游固废端、中游制造端、下游应用端。
+          </p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+              <div class="features-icons-icon d-flex"><i class="bi-database-fill-up m-auto text-primary"></i></div>
+              <h3>在线上报与智能建档</h3>
+              <p class="lead mb-0">企业在线填报固废参数，自动归类并生成电子档案，实现标准化数据沉淀。</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+              <div class="features-icons-icon d-flex"><i class="bi-diagram-3-fill m-auto text-primary"></i></div>
+              <h3>供需匹配与采购撮合</h3>
+              <p class="lead mb-0">按距离、价格、成分适配度进行推荐，支持询价、比价、锁价和长约采购。</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+              <div class="features-icons-icon d-flex"><i class="bi-shield-check m-auto text-primary"></i></div>
+              <h3>全流程溯源与合规</h3>
+              <p class="lead mb-0">实现“一物一码”追踪，支持处置证明、资源化利用报告与碳减排核算输出。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-4">
+          <div class="col-lg-4">
+            <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+              <div class="features-icons-icon d-flex"><i class="bi-truck m-auto text-primary"></i></div>
+              <h3>物流仓储与调度协同</h3>
+              <p class="lead mb-0">支持路线规划、车辆定位与共享仓储，降低运输风险与仓储成本。</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="features-icons-item mx-auto mb-5 mb-lg-0 mb-lg-3">
+              <div class="features-icons-icon d-flex"><i class="bi-bar-chart-line-fill m-auto text-primary"></i></div>
+              <h3>成分检测与品质分级</h3>
+              <p class="lead mb-0">上传化验单与现场图片后快速评估可用性，输出优级/一级/二级建议。</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="features-icons-item mx-auto mb-0 mb-lg-3">
+              <div class="features-icons-icon d-flex"><i class="bi-wallet2 m-auto text-primary"></i></div>
+              <h3>交易结算与金融接口</h3>
+              <p class="lead mb-0">支持在线签约、电子合同与担保结算，并预留供应链金融接口。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="business" class="showcase">
+      <div class="container-fluid p-0">
+        <div class="row g-0">
+          <div class="col-lg-6 order-lg-2 text-white showcase-img" style="background-image: url('assets/images/green/process.jpg')"></div>
+          <div class="col-lg-6 order-lg-1 my-auto showcase-text">
+            <h2>五位一体运营闭环</h2>
+            <p class="lead mb-2"><strong>研发（R&D）：</strong> 高校科研平台 + 企业应用开发协同。</p>
+            <p class="lead mb-2"><strong>生产（Production）：</strong> 分阶段扩产与工艺优化并行。</p>
+            <p class="lead mb-2"><strong>供应链（Supply Chain）：</strong> 战略采购 + 全流程追溯。</p>
+            <p class="lead mb-2"><strong>销售（Sales）：</strong> 直销 + 经销 + 政策项目 + 线上渠道。</p>
+            <p class="lead mb-0"><strong>服务（Service）：</strong> 售前、售中、售后一体化技术服务。</p>
+          </div>
+        </div>
+        <div class="row g-0">
+          <div class="col-lg-6 text-white showcase-img" style="background-image: url('assets/images/green/shiyou.png')"></div>
+          <div class="col-lg-6 my-auto showcase-text">
+            <h2>核心财务口径（已统一）</h2>
+            <div class="row g-3 mt-2">
+              <div class="col-6"><p class="mb-1"><strong>40%</strong></p><p class="mb-0">原料成本优化</p></div>
+              <div class="col-6"><p class="mb-1"><strong>200 吨</strong></p><p class="mb-0">中试/短期产能</p></div>
+              <div class="col-6"><p class="mb-1"><strong>1000 吨</strong></p><p class="mb-0">扩产/中期产能</p></div>
+              <div class="col-6"><p class="mb-1"><strong>2.35 年</strong></p><p class="mb-0">静态回收期</p></div>
+              <div class="col-6"><p class="mb-1"><strong>2.5 年</strong></p><p class="mb-0">动态回收期</p></div>
+              <div class="col-6"><p class="mb-1"><strong>&ge;55%</strong></p><p class="mb-0">综合毛利率</p></div>
+              <div class="col-6"><p class="mb-1"><strong>&ge;80%</strong></p><p class="mb-0">年营收增长率</p></div>
+              <div class="col-6"><p class="mb-1"><strong>人民币 200 万</strong></p><p class="mb-0">注册资本</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="testimonials text-center bg-light">
+      <div class="container">
+        <div class="ud-section-title text-center mx-auto mb-5">
+          <span>发展路线</span>
+          <h2>按“中试验证 - 规模扩产 - 生态延伸”分阶段推进</h2>
+          <p>路线聚焦产能爬坡、客户扩展、生态协同三条主线。</p>
+        </div>
+
+        <div class="row">
+          <div class="col-lg-4">
+            <div class="testimonial-item mx-auto mb-5 mb-lg-0">
+              <img class="img-fluid rounded-circle mb-3" src="assets/images/green/chuanganqi.png" alt="短期阶段" />
+              <h5>短期（1-2年）</h5>
+              <p class="font-weight-light mb-0">完成中试量产与首批标杆客户导入。<br/>产能：200 吨，目标：5-8 家核心客户。</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="testimonial-item mx-auto mb-5 mb-lg-0">
+              <img class="img-fluid rounded-circle mb-3" src="assets/images/green/zhenlie.png" alt="中期阶段" />
+              <h5>中期（3-5年）</h5>
+              <p class="font-weight-light mb-0">扩建产线并形成全国市场覆盖。<br/>产能：1000 吨，目标：行业龙头客户拓展。</p>
+            </div>
+          </div>
+          <div class="col-lg-4">
+            <div class="testimonial-item mx-auto mb-5 mb-lg-0">
+              <img class="img-fluid rounded-circle mb-3" src="assets/images/green/safe.png" alt="长期阶段" />
+              <h5>长期（5年以上）</h5>
+              <p class="font-weight-light mb-0">向“材料 + 平台 + 服务”一体化生态延展。<br/>方向：技术输出，目标：行业标杆品牌。</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="row mt-5">
+          <div class="col-lg-12">
+            <h5 class="mb-3">产学研与合作网络</h5>
+            <p class="mb-0">中国地质大学（北京） · 朗耐德耐火材料有限公司 · 国钛金属股份有限公司 · 瑞泰科技股份有限公司 · 东泰精铸责任公司</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="ud-contact">
+      <div class="container">
+        <div class="row align-items-center">
+          <div class="col-xl-7 col-lg-7">
+            <div class="ud-contact-content-wrapper">
+              <div class="ud-contact-title">
+                <span>CONTACT</span>
+                <h2>绿瓷防盾<br />欢迎对接项目合作与产业化落地</h2>
+              </div>
+              <div class="ud-contact-info-wrapper">
+                <div class="ud-single-info">
+                  <div class="ud-info-icon"><i class="lni lni-map-marker"></i></div>
+                  <div class="ud-info-meta">
+                    <h5>地址</h5>
+                    <p>北京市海淀区学院路 29 号（项目团队）</p>
+                  </div>
+                </div>
+                <div class="ud-single-info">
+                  <div class="ud-info-icon"><i class="lni lni-phone"></i></div>
+                  <div class="ud-info-meta">
+                    <h5>电话</h5>
+                    <p>19801929939</p>
+                  </div>
+                </div>
+                <div class="ud-single-info">
+                  <div class="ud-info-icon"><i class="lni lni-envelope"></i></div>
+                  <div class="ud-info-meta">
+                    <h5>邮箱</h5>
+                    <p>lvci@gmail.com</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-xl-5 col-lg-5">
+            <div class="ud-contact-form-wrapper wow fadeInUp" data-wow-delay=".2s">
+              <h3 class="ud-contact-form-title">留言咨询</h3>
+              <form class="ud-contact-form">
+                <div class="ud-form-group">
+                  <label for="fullName">姓名*</label>
+                  <input type="text" name="fullName" placeholder="请输入姓名" />
+                </div>
+                <div class="ud-form-group">
+                  <label for="email">邮箱*</label>
+                  <input type="email" name="email" placeholder="请输入邮箱" />
+                </div>
+                <div class="ud-form-group">
+                  <label for="phone">联系电话*</label>
+                  <input type="text" name="phone" placeholder="请输入联系电话" />
+                </div>
+                <div class="ud-form-group">
+                  <label for="message">需求说明*</label>
+                  <textarea name="message" rows="3" placeholder="请输入行业场景、采购需求或合作方向"></textarea>
+                </div>
+                <div class="ud-form-group mb-0">
+                  <button type="submit" class="ud-main-btn">提交需求</button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="ud-footer wow fadeInUp" data-wow-delay=".1s">
+      <div class="ud-footer-widgets" style="padding-top: 60px; padding-bottom: 30px;">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <div class="ud-widget" style="text-align: center;">
+                <a href="#home" class="ud-footer-logo">
+                  <img src="assets/images/green/logo.png" alt="绿瓷防盾" style="max-height: 44px; margin: 0 auto 12px;" />
+                </a>
+                <p class="ud-widget-desc" style="max-width: 760px; margin: 0 auto;">
+                  绿瓷防盾聚焦双固废高值化与工业防腐材料创新，以“技术可信、商业可行、合规可追溯”为主线，服务工业绿色低碳转型。
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="ud-footer-bottom">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-12">
+              <p class="ud-footer-bottom-right" style="text-align: center; width: 100%;">
+                © 2026 绿瓷防盾 | 固废焕新 · 工业防护 · 绿色赋能
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <a href="javascript:void(0)" class="back-to-top"><i class="lni lni-chevron-up"></i></a>
+
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/wow.min.js"></script>
+    <script src="assets/js/main.js"></script>
+    <script>
+      const pageLink = document.querySelectorAll(".ud-menu-scroll");
+      pageLink.forEach((elem) => {
+        elem.addEventListener("click", (e) => {
+          e.preventDefault();
+          const target = document.querySelector(elem.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({ behavior: "smooth", block: "start" });
+          }
+        });
+      });
+
+      function onScroll() {
+        const sections = document.querySelectorAll(".ud-menu-scroll");
+        const scrollPos =
+          window.pageYOffset || document.documentElement.scrollTop || document.body.scrollTop;
+
+        for (let i = 0; i < sections.length; i++) {
+          const currLink = sections[i];
+          const val = currLink.getAttribute("href");
+          const refElement = document.querySelector(val);
+          if (!refElement) continue;
+
+          const scrollTopMinus = scrollPos + 90;
+          if (
+            refElement.offsetTop <= scrollTopMinus &&
+            refElement.offsetTop + refElement.offsetHeight > scrollTopMinus
+          ) {
+            document.querySelectorAll(".ud-menu-scroll").forEach((x) => x.classList.remove("active"));
+            currLink.classList.add("active");
+          }
+        }
+      }
+      window.document.addEventListener("scroll", onScroll);
+    </script>
+  </body>
+</html>
+
+
+
+
+
+
